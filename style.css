@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background-image: url('bg44.jpg');
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  width: 360px;
+  background: #040720;
+  color: #ffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: #FFFFFF;
+  text-align: center;
+}
+
+.display {
+  font-size: 36px;
+  font-weight: 600;
+  margin: 12px 0 18px;
+  letter-spacing: 1px;
+}
+
+.controls button {
+  padding: 10px 14px;
+  margin: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.laps {
+  list-style: none;
+  padding: 0;
+  margin-top: 14px;
+  max-height: 160px;
+  overflow: auto;
+  text-align: left;
+}
+
+.laps li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f0f0f0;
+  font-family: monospace;
+}
